@@ -1,0 +1,13 @@
+[package]
+name = "gaaius-ai-quantumvm"
+version = "0.1.0"
+edition = "2021"
+authors = ["GAAIUS MEGACHAIN Contributors"]
+description = "GAAIUS MEGACHAIN Quantum VM: Modular, open-source, enterprise-grade quantum-resistant virtual machine."
+license = "Apache-2.0"
+
+[lib]
+name = "gaaius_quantumvm"
+path = "src/lib.rs"
+
+[dependencies]
